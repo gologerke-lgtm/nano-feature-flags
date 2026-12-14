@@ -1,0 +1,16 @@
+{
+  "name": "nano-feature-flags",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic feature flag engine, percentage rollout evaluator, and HTTP control server",
+  "main": "src/flags.js",
+  "bin": {
+    "nano-feature-flags": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test tests/flags.test.js",
+    "start": "node bin/cli.js"
+  },
+  "keywords": ["feature-flags", "ab-testing", "rollout", "canary", "zero-dependency"],
+  "author": "gologerke-lgtm",
+  "license": "MIT"
+}
